@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">GHOST.exe — a tiny ghost companion</title>
+  <desc id="desc">Original pixel-inspired white ghost floating over a midnight-blue field with a cyan halo and terminal-style lettering.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#1b2b40"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0.85" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".7" stop-color="#f0f8ff"/>
+      <stop offset="1" stop-color="#bbdded"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="960" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="300" cy="208" r="118" fill="#70d9ff" opacity=".14" filter="url(#glow)"/>
+  <circle cx="300" cy="208" r="104" fill="none" stroke="#75dcff" stroke-opacity=".22" stroke-width="2"/>
+  <g transform="translate(185 86)" shape-rendering="crispEdges">
+    <path d="M56 59 73 37l27-14 40-5 38 14 25 28 8 34v98l-22-12-22 13-22-13-22 13-22-13-22 13-22-13-22 12V98z"
+      fill="#172333" transform="translate(5 7)"/>
+    <path d="m58 57 17-22 27-14 39-5 37 14 25 28 8 34v98l-22-12-22 13-22-13-22 13-22-13-22 13-22-13-22 12V94z"
+      fill="url(#body)" stroke="#d8f3ff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M88 94q10-14 21 0M150 94q10-14 21 0" fill="none" stroke="#19314a" stroke-width="8" stroke-linecap="round"/>
+    <path d="M116 117q14 15 28 0" fill="none" stroke="#19314a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="73" cy="112" r="7" fill="#ffafc8" opacity=".75"/>
+    <circle cx="190" cy="112" r="7" fill="#ffafc8" opacity=".75"/>
+    <path d="m91 159 14-8m58 8-14-8" stroke="#a9d8ee" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g fill="#9fe7ff" opacity=".8">
+    <path d="M148 87h12v4h-12zM154 81h4v16h-4z"/>
+    <circle cx="403" cy="110" r="3"/><circle cx="171" cy="302" r="3"/>
+    <path d="M420 280h10v3h-10zM423 276h3v11h-3z"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="482" y="168" fill="#8be5ff" font-size="16" letter-spacing="4">A LOCAL-FIRST COMPANION</text>
+    <text x="478" y="224" fill="#f3f8ff" font-size="54" font-weight="700" letter-spacing="1">GHOST.exe</text>
+    <text x="482" y="263" fill="#b8c8d8" font-size="18">A laptop-sized brain.</text>
+    <text x="482" y="291" fill="#b8c8d8" font-size="18">An ESP32 body.</text>
+    <rect x="482" y="323" width="12" height="22" rx="2" fill="#80e4ff"/>
+    <text x="506" y="341" fill="#80e4ff" font-size="16">LISTENING FOR “GHOST”</text>
+  </g>
+</svg>

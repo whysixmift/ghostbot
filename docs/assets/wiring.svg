@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">GHOST.exe I²C wiring</title>
+  <desc id="desc">The OLED and MPU6050 connect in parallel to ESP32-C3 3.3 volts, ground, GPIO4 SDA, and GPIO5 SCL.</desc>
+  <defs>
+    <style>
+      .board{fill:#14283a;stroke:#3e7891;stroke-width:2}
+      .module{fill:#1b3448;stroke:#69abc2;stroke-width:2}
+      .head{font:700 18px system-ui,sans-serif;fill:#eef8ff}
+      .label{font:15px ui-monospace,monospace;fill:#c4d6e0}
+      .note{font:13px system-ui,sans-serif;fill:#8faaba}
+      .wire1{stroke:#f2a76e}.wire2{stroke:#9cb7ff}.wire3{stroke:#6fe0b0}.wire4{stroke:#e6d47f}
+      .wire{stroke-width:4;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="#101a27"/>
+  <rect x="40" y="55" width="250" height="250" rx="18" class="board"/>
+  <text x="165" y="91" text-anchor="middle" class="head">ESP32-C3 SuperMini</text>
+  <text x="74" y="143" class="label">3V3</text>
+  <text x="74" y="187" class="label">GND</text>
+  <text x="74" y="231" class="label">GPIO4 · SDA</text>
+  <text x="74" y="275" class="label">GPIO5 · SCL</text>
+  <circle cx="260" cy="137" r="6" fill="#f2a76e"/><circle cx="260" cy="181" r="6" fill="#9cb7ff"/>
+  <circle cx="260" cy="225" r="6" fill="#6fe0b0"/><circle cx="260" cy="269" r="6" fill="#e6d47f"/>
+  <rect x="650" y="76" width="260" height="90" rx="14" class="module"/>
+  <text x="780" y="111" text-anchor="middle" class="head">SSD1306 OLED</text>
+  <text x="780" y="140" text-anchor="middle" class="label">VCC · GND · SDA · SCL</text>
+  <rect x="650" y="207" width="260" height="90" rx="14" class="module"/>
+  <text x="780" y="242" text-anchor="middle" class="head">MPU6050</text>
+  <text x="780" y="271" text-anchor="middle" class="label">VCC · GND · SDA · SCL</text>
+  <path d="M260 137H490V99H650M490 99v131h160" class="wire wire1"/>
+  <path d="M260 181H515V121H650M515 121v131h135" class="wire wire2"/>
+  <path d="M260 225H540V143H650M540 143v131h110" class="wire wire3"/>
+  <path d="M260 269H565V157H650M565 157v131h85" class="wire wire4"/>
+  <text x="490" y="327" text-anchor="middle" class="note">Connect matching signal names in parallel. Power from 3V3; share ground.</text>
+</svg>

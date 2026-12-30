@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="title desc">
+  <title id="title">GHOST.exe system architecture</title>
+  <desc id="desc">Laptop microphone sends speech through local wake detection to the selected cloud or local voice provider. Laptop speaker and playback amplitude connect to an ESP32-C3 over USB serial; OLED and MPU6050 are attached to the ESP32.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#6baec7"/>
+    </marker>
+    <style>
+      .box{fill:#162638;stroke:#477084;stroke-width:2}
+      .soft{fill:#1d3448;stroke:#5aa4bd;stroke-width:2}
+      .title{font:700 19px system-ui,sans-serif;fill:#edf8ff}
+      .text{font:15px system-ui,sans-serif;fill:#bdcfda}
+      .tiny{font:13px system-ui,sans-serif;fill:#90aaba}
+      .line{stroke:#6baec7;stroke-width:3;fill:none;marker-end:url(#arrow)}
+      .back{stroke:#d69bdb;stroke-width:2;fill:none;stroke-dasharray:7 6;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1120" height="390" rx="22" fill="#101a27"/>
+  <text x="34" y="42" class="title">VOICE + BODY — the laptop does the listening and talking</text>
+  <rect x="30" y="78" width="672" height="274" rx="18" class="box"/>
+  <text x="54" y="111" class="title">LAPTOP · Python backend</text>
+  <rect x="54" y="145" width="145" height="78" rx="12" class="soft"/>
+  <text x="126" y="176" text-anchor="middle" class="title">Microphone</text>
+  <text x="126" y="200" text-anchor="middle" class="tiny">local capture</text>
+  <rect x="250" y="145" width="170" height="78" rx="12" class="soft"/>
+  <text x="335" y="176" text-anchor="middle" class="title">Wake + VAD</text>
+  <text x="335" y="200" text-anchor="middle" class="tiny">Whisper Tiny · local</text>
+  <rect x="470" y="131" width="204" height="106" rx="12" class="soft"/>
+  <text x="572" y="166" text-anchor="middle" class="title">Voice provider</text>
+  <text x="572" y="190" text-anchor="middle" class="tiny">XiaoZhi cloud · default</text>
+  <text x="572" y="211" text-anchor="middle" class="tiny">or local STT / LLM / TTS</text>
+  <path d="M199 184h45M420 184h44" class="line"/>
+  <rect x="250" y="255" width="170" height="66" rx="12" class="soft"/>
+  <text x="335" y="283" text-anchor="middle" class="title">Laptop speaker</text>
+  <text x="335" y="304" text-anchor="middle" class="tiny">real audio playback</text>
+  <path d="M470 213 420 268" class="line"/>
+  <rect x="755" y="78" width="335" height="274" rx="18" class="box"/>
+  <text x="779" y="111" class="title">ESP32-C3 · USB serial</text>
+  <rect x="788" y="145" width="270" height="72" rx="12" class="soft"/>
+  <text x="923" y="176" text-anchor="middle" class="title">State + animation engine</text>
+  <text x="923" y="199" text-anchor="middle" class="tiny">expressions · mouth · motion reactions</text>
+  <rect x="788" y="254" width="120" height="66" rx="12" class="soft"/>
+  <text x="848" y="282" text-anchor="middle" class="title">SSD1306</text>
+  <text x="848" y="303" text-anchor="middle" class="tiny">128 × 64</text>
+  <rect x="938" y="254" width="120" height="66" rx="12" class="soft"/>
+  <text x="998" y="282" text-anchor="middle" class="title">MPU6050</text>
+  <text x="998" y="303" text-anchor="middle" class="tiny">I²C · tilt / shake</text>
+  <path d="M923 217v30M908 287h26" class="line"/>
+  <path d="M674 174h75" class="line"/>
+  <path d="M755 200 722 228 676 228" class="back"/>
+  <text x="704" y="160" class="tiny">validated JSON +</text>
+  <text x="704" y="178" class="tiny">speech amplitude</text>
+  <text x="590" y="332" class="tiny">Motion events flow back to the laptop · voice audio is not processed on the ESP32</text>
+</svg>

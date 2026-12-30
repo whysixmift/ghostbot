@@ -1,0 +1,7 @@
+#pragma once
+
+#define GHOST_WIFI_SSID "your-2.4GHz-wifi-name"
+#define GHOST_WIFI_PASSWORD "your-wifi-password"
+#define GHOST_BACKEND_HOST "192.168.1.10"
+#define GHOST_BACKEND_PORT 8765
+#define GHOST_BACKEND_PATH "/ghost/ws"
